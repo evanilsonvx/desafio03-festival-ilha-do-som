@@ -39,7 +39,7 @@ mapas de calor e a estimativa de perda.
 
 ## 3. Planilha do squad
 
-`preencher: link da planilha no Google Sheets, com compartilhamento em "Qualquer pessoa com o link: Leitor"`
+https://docs.google.com/spreadsheets/d/1Sd23VWnipKrc2XweIPOT_fyoEztfludhKoHx5rfXKkY/edit?usp=sharing
 
 A mesma planilha está neste repositório em
 [`analise/planilha_squad.xlsx`](analise/planilha_squad.xlsx).
