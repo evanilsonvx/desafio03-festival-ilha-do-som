@@ -22,7 +22,7 @@ perdido — e, principalmente, **qual problema realmente custou dinheiro**.
 **Todos os cinco integrantes do grupo participaram da entrega.**
 
 O desafio previa um integrante da trilha de **Automação** para coletar os relatos do site via
-Make e enviar o e-mail ao diretor. Nosso grupo na plataforma é formado apenas por integrantes
+Make e enviar o e-mail ao diretor, só que o mesmo não cumpriu o desafio e saiu do time informando que não faria ( Lucas Frazão ). Nosso grupo na plataforma é formado apenas por integrantes
 de Ciência de Dados, e não conseguimos a participação de alguém de Automação dentro do prazo.
 A coleta dos 49 relatos foi então feita manualmente, a partir do site de feedback do festival,
 para que a análise pudesse seguir — a base está em [`dados/relatos.csv`](dados/relatos.csv) e
